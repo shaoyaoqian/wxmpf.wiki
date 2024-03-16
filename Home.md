@@ -2,7 +2,7 @@ Welcome to the wxmpf wiki!
 # 1. 多孔介质弹性力学
 
 模型由IB系统和Darcy系统构成，Darcy系统由**拉格朗日形式的Darcy方程**和**多孔弹性材料的本构方程**构成其具体形式为
-
+   
 $$
 \begin{align*}
 \left\{
