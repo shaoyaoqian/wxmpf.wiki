@@ -1,5 +1,5 @@
 Welcome to the wxmpf wiki!
-### 1. 多孔介质弹性力学
+# 1. 多孔介质弹性力学
 
 模型由IB系统和Darcy系统构成，Darcy系统由**拉格朗日形式的Darcy方程**和**多孔弹性材料的本构方程**构成其具体形式为
 
@@ -87,13 +87,14 @@ $$
 \begin{align*}
 \left\{
 \begin{array}{l}
-\frac{M^{\textcolor{red}{n+1}}-M^{\textcolor{red}{n}}}{\Delta t} + \nabla\cdot(\rho W^{\textcolor{red}{n+1}}) = \rho S^{{n+1}} \\
+\frac{M^{\textcolor{red}{n+1}}-M^{\textcolor{red}{n}}}{\Delta t}+(\rho W^{\textcolor{red}{n+1}}) = \rho S^{\textcolor{red}{n+1}}\\
 W^{\textcolor{red}{n+1}} = -J\mathbb{F}^{-1}\mathbb{K}\mathbb{F}^{-T}\nabla P^{\textcolor{red}{n+1}} \\
 P^{\textcolor{red}{n+1}} = P_{0} + M_{b}\left(b(1-J) + \frac{M^{\textcolor{red}{n+1}}}{\rho}\right)f(J) - \kappa_{0}\frac{\rho}{M^{\textcolor{red}{n}}+\rho\phi_{0}}
 \end{array}
 \right.
 \end{align*}\tag{6}
 $$
+
 
 **给定位移**，通过下面的算例验证。
 
